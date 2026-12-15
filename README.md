@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0349-intersection-of-two-arrays) |
 ## Two Pointers
 |  |
@@ -22,5 +23,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0349-intersection-of-two-arrays) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
