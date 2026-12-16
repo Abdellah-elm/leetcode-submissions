@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0349-intersection-of-two-arrays) |
 ## Hash Table
 |  |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0349-intersection-of-two-arrays) |
 ## Two Pointers
 |  |
@@ -30,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0349-intersection-of-two-arrays) |
 ## String
 |  |
@@ -40,12 +43,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0169-majority-element) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
