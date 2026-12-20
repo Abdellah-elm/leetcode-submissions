@@ -9,7 +9,7 @@ class Solution {
 
             char c = s.charAt(r);
 
-            // 1. Ajouter c au HashMap
+
             if (!map.containsKey(c)) {
                 map.put(c, 1);
 
@@ -18,12 +18,11 @@ class Solution {
                 map.put(c, map.get(c) + 1);
 
             }
-            // 2. Actualiser max2
             max2 = Math.max(max2, map.get(c));
        
             while (r - l + 1 - max2 > k) {
      char y = s.charAt(l);
-                // 3. Décrémenter la fréquence de s.charAt(l)
+
                 if (map.containsKey(y)) {
                     map.put(y, map.get(y) - 1);
 
