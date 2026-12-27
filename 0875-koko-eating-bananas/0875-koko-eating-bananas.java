@@ -14,7 +14,11 @@ class Solution {
             long total = 0;
 
             for (int p : piles) {
-                total += (p + (long) mid - 1) / mid;
+                total += p / mid;
+
+                if (p % mid != 0) {
+                    total++;
+                }
             }
 
             if (total <= h) {
