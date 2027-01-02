@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0904-fruit-into-baskets) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0347-top-k-frequent-elements) |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -160,4 +162,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/0155-min-stack) |
+## Math
+|  |
+| ------- |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
+## Simulation
+|  |
+| ------- |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/Abdellah-elm/leetcode-submissions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 <!---LeetCode Topics End-->
